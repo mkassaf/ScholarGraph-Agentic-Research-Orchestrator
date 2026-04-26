@@ -1,0 +1,26 @@
+# Core orchestration
+langgraph>=0.2.0
+langchain-core>=0.3.0
+
+# LLM client (Gemini via OpenAI-compatible endpoint)
+openai>=1.40.0
+
+# Web scraping
+firecrawl-py>=1.0.0
+
+# PDF parsing (local, no API cost)
+pdfplumber>=0.11.0
+httpx>=0.27.0
+
+# FastAPI backend
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+
+# Microsoft Teams Bot Framework
+botbuilder-core>=4.16.0
+botbuilder-integration-aiohttp>=4.16.0
+aiohttp>=3.9.0
+
+# Config & utilities
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
